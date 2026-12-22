@@ -94,11 +94,13 @@ Testbench file:
 
 The design was simulated using **Xilinx Vivado 2025.2**.
 
-The simulation waveform verifies that each one-hot input combination produces its expected 3-bit binary output.
+The simulation waveform verifies that all 8 one-hot input combinations produce their corresponding 3-bit binary outputs.
 
 ### Simulation Waveform
 
-![Encoder Simulation Waveform](simulation/waveform.png)
+![8-to-3 Encoder Simulation Waveform](https://github.com/trishikaprasad/encoder_8_3/blob/main/Screenshot%202026-12-22%20132615.png?raw=true)
+
+[View Simulation Waveform](https://github.com/trishikaprasad/encoder_8_3/blob/main/Screenshot%202026-12-22%20132615.png)
 
 ## 🛠️ Tools and Technologies Used
 
